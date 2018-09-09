@@ -1,1 +1,0 @@
-*Problem* Quick sort a tree
