@@ -1,0 +1,42 @@
+**Problem** if two strings are given, find the longest common subsequence between those two strings, let two strings are <pre><code>"AGGTAB", "GXTXAYB"</code></pre>the output is 4 and the longest common subsequence is <pre><code>"GTAB"</code></pre>
+
+***
+
+*Answer*<pre><code>
+public class Longest_Common_Subsequence {
+    private int Solution(String a, String b) {
+        int l = 0 ;
+        int [][] metrics = new int [a.length()][b.length()];
+        // if index of b == 0
+        for (int i=0; i < a.length(); i ++) {
+            metrics[i][0] = a.charAt(i) == b.charAt(0) ? 1: 0 ;
+            l = l > metrics[i][0]? l: metrics[i][0];
+        }
+        // if index of a == 0
+        for (int i=0; i < b.length(); i ++) {
+            metrics[0][i] = b.charAt(i) == a.charAt(0) ? 1: 0 ;
+            l = l > metrics[0][i]? l: metrics[0][i];
+        }
+        for (int i=1; i < a.length(); i ++) {
+            for (int j=1; j < b.length(); j++) {
+                if (a.charAt(i) == b.charAt(j)) {
+                    metrics[i][j] =  metrics[i-1][j-1] + 1;
+                } else {
+                    metrics[i][j] = Integer.max(metrics[i][j-1], metrics[i][j]) ;
+                }
+                l = l > metrics[i][j]? l: metrics[i][j];
+            }
+        }
+        return l ;
+    }
+    public static void main(String args[]) {
+        // using Dynamic Programming
+        Longest_Common_Subsequence obj = new Longest_Common_Subsequence();
+        System.out.print(obj.Solution("AGGTAB", "AGGXTXAYB"));
+    }
+}
+</code></pre>
+
+***
+
+"geeksforgeeks explanation":https://www.geeksforgeeks.org/longest-common-subsequence-dp-4/
