@@ -1,4 +1,6 @@
-* [Leetcode Solutions](https://github.com/shenweihai1/algorithms/wiki/Leetcode-Solutions)
+1. [Leetcode Solutions](https://github.com/shenweihai1/algorithms/wiki/Leetcode-Solutions)
+2. [The Beauty Of Programming](https://github.com/shenweihai1/algorithms/wiki/The-Beauty-Of-Programming)
+
 * [Longest Common Subsequence Problem (LCS-Problem) - Solved](https://github.com/shenweihai1/algorithms/wiki/Longest-Common-Subsequence-Problem-(LCS-Problem))
 * [Longest Common Substring - Solved](https://github.com/shenweihai1/algorithms/wiki/Longest-Common-Substring)
 * [Longest Increasing Subsequence-Problem-(LIS-Problem) - Solved](https://github.com/shenweihai1/algorithms/wiki/Longest-Increasing-Subsequence-Problem-(LIS-Problem))
