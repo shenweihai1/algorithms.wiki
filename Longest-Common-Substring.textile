@@ -3,7 +3,36 @@
 ***
 
 *Answer*
-<pre><code></code></pre>
+<pre><code>public class Longest_Common_Substring {
+    private int Solution(String a, String b) {
+        int l = 0 ;
+        int [][] metrics = new int [a.length()][b.length()];
+        // if index of b == 0
+        for (int i=0; i < a.length(); i ++) {
+            metrics[i][0] = a.charAt(i) == b.charAt(0) ? 1: 0 ;
+            l = l > metrics[i][0]? l: metrics[i][0] ;
+        }
+        // if index of a == 0
+        for (int i=0; i < b.length(); i ++) {
+            metrics[0][i] = b.charAt(i) == a.charAt(0) ? 1: 0 ;
+            l = l > metrics[0][i]? l: metrics[0][i];
+        }
+        for (int i=1; i < a.length(); i ++) {
+            for (int j=1; j < b.length(); j++) {
+                metrics[i][j] = a.charAt(i) == b.charAt(j) ? metrics[i-1][j-1] + 1: 0 ;
+                l = l > metrics[i][j]? l: metrics[i][j];
+            }
+        }
+        return l ;
+    }
+    public static void main(String args[]) {
+        // the simple solution is consider all possible substring of first string, and for each substring check if it is in the second string, the time complexity is O(m * n^2)
+        // using Dynamic Programming
+        Longest_Common_Substring obj = new Longest_Common_Substring();
+        System.out.print(obj.Solution("geekxxxx", "Ilovegeekxssxwebsite"));
+    }
+}
+</code></pre>
 
 ***
 
