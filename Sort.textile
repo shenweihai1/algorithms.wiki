@@ -1,4 +1,4 @@
-*Problem* Quick sort a tree
+*Problem* Quick sort & Heap Sort
 
 ***
 
