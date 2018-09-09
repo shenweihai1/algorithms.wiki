@@ -1,0 +1,35 @@
+*Problem* a stack with several elements given, reverse this stack, must use recursion
+
+*Answer*
+<pre><code>import java.util.Stack;
+public class Reverse_Stack {
+    private void Solution (Stack<Integer> sk) {
+        if (!sk.empty()) {
+            int k = sk.pop() ;
+            Solution(sk) ;
+            pushToBottom(sk, k) ;
+        }
+    }
+    private void pushToBottom(Stack<Integer> sk, int l) {
+        if (sk.empty()) {
+            sk.push(l) ;
+        } else {
+            int q = sk.pop() ;
+            pushToBottom(sk, l) ;
+            sk.push(q) ;
+        }
+    }
+    public static void main(String []args) {
+        Stack<Integer> sk = new Stack<>();
+        sk.push(1) ;
+        sk.push(2) ;
+        sk.push(3) ;
+        sk.push(4) ;
+        sk.push(5) ;
+        System.out.println(sk);
+        Reverse_Stack obj = new Reverse_Stack() ;
+        obj.Solution(sk) ;
+        System.out.println(sk);
+    }
+}
+</code></pre>
