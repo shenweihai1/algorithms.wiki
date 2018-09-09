@@ -1,4 +1,10 @@
-*Problem* Bubble Sort & Quick Sort & Heap Sort & Counting Sort
+*Problem* an array given, sort the array into an increasing array, let array is <pre><code>[1, 51, 2, 4, 23, 5, 24, 5]</code></pre> output is <pre><code>[1, 2, 4, 5, 5, 23, 24, 51]</code></pre> Bubble Sort & Quick Sort & Heap Sort & Counting Sort
+
+***
+
+*Bubble Sort*
+
+
 
 ***
 
