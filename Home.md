@@ -11,4 +11,4 @@
 * [Several-algorithms-about-Tree](https://github.com/shenweihai1/algorithms/wiki/Several-algorithms-about-Tree)
 * [Balanced-Parenthesis - Solved](https://github.com/shenweihai1/algorithms/wiki/Balanced-Parenthesis)
 * [2-Queues => Stack-& 2-Stacks => Queue](https://github.com/shenweihai1/algorithms/wiki/2-Queues-=--Stack-&-2-Stacks-=--Queue)
-* [Fibonacci Sequence](https://github.com/shenweihai1/algorithms/wiki/Fibonacci-Sequence)
+* [Fibonacci Sequence Using Mathematics](https://github.com/shenweihai1/algorithms/wiki/Fibonacci-Sequence)
