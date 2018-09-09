@@ -1,1 +1,1 @@
-*37. find ugly numbers *
+*37. find ugly numbers*
