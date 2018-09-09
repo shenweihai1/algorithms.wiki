@@ -1,0 +1,1 @@
+*Problem* check a given string if it has symmetrical parenthesis, let string is <pre><code>((2+4)*10)</code></pre> accepted
