@@ -36,5 +36,4 @@
 
 ***
 
-*explanation* 
 "geeksforgeeks explanation":https://www.geeksforgeeks.org/longest-common-substring-dp-29/
