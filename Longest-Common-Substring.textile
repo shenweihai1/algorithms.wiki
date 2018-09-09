@@ -1,0 +1,7 @@
+**Problem** two strings are given, find the longest common substring within those two string. Let two strings each are <pre><code>"GeeksforGeeks", "GeeksIsGood"</code></pre> the output is 5 and the longest common substring is <pre><code>"Geeks"</code></pre>
+
+
+***
+
+*explanation* 
+"geeksforgeeks explanation":https://www.geeksforgeeks.org/longest-common-substring-dp-29/
