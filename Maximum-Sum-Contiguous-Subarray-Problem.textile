@@ -1,8 +1,7 @@
 **Problem** an array of numbers given, please find the largest sum of the contiguous subarray. Let the array is <pre><code>[-2, -3, 4, -1, -2, 1, 5, -3]</code></pre> the output is <pre><code>[4, -1, -2, 1, 5]</code></pre> largest sum is 7.
 
 **Answer**
-<pre><code>
-public class Maximum_Sum_Contiguous_Subarray {
+<pre><code>public class Maximum_Sum_Contiguous_Subarray {
     private int Solution(int []input) {
         // special case: all numbers are negative
         int max_number = -1 ;
