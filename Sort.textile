@@ -27,7 +27,7 @@ public class Sort {
 
 ***
 
-*Quick Sort*
+*Quick Sort* Quicksort Algorithm is a kind of Divide and Conquer algorithm, like all Divide and Conquer algorithm, it first divides the array into two smaller sub-arrays, and then recursively sort the sub-arrays. 
 
 ***
 
