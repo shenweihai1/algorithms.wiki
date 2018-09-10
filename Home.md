@@ -1,8 +1,11 @@
-1. [Leetcode Solutions](https://github.com/shenweihai1/algorithms/wiki/Leetcode-Solutions)
-2. [The Beauty Of Programming](https://github.com/shenweihai1/algorithms/wiki/The-Beauty-Of-Programming)
-3. [100 Programming Problems Series](https://github.com/shenweihai1/algorithms/wiki/100-Programming-Problems-Series)
-4. [Several algorithms about Trees](https://github.com/shenweihai1/algorithms/wiki/Several-algorithms-about-Tree)
-
+***
+* [Leetcode Solutions](https://github.com/shenweihai1/algorithms/wiki/Leetcode-Solutions)
+* [The Beauty Of Programming](https://github.com/shenweihai1/algorithms/wiki/The-Beauty-Of-Programming)
+* [100 Programming Problems Series](https://github.com/shenweihai1/algorithms/wiki/100-Programming-Problems-Series)
+* [Several algorithms about Trees](https://github.com/shenweihai1/algorithms/wiki/Several-algorithms-about-Tree)
+***
+* [RA interview For JAVA developer 2018.09-10](https://github.com/shenweihai1/algorithms/wiki/RA-interview-For-JAVA-developer---2018.09-10)
+***
 * [Longest Common Subsequence Problem (LCS-Problem) - Solved](https://github.com/shenweihai1/algorithms/wiki/Longest-Common-Subsequence-Problem-(LCS-Problem))
 * [Longest Common Substring - Solved](https://github.com/shenweihai1/algorithms/wiki/Longest-Common-Substring)
 * [Longest Increasing Subsequence-Problem-(LIS-Problem) - Solved](https://github.com/shenweihai1/algorithms/wiki/Longest-Increasing-Subsequence-Problem-(LIS-Problem))
