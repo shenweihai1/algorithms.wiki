@@ -7,11 +7,12 @@
 
 具体过程
 <pre><code>1. 说一下你自己的工作经验
-2. 我问一下JAVA相关的问题, java.util.collections, ArrayList, Hashmap具体实现逻辑
+2. 我问一下JAVA相关的问题, java.util.collections, ArrayList, Hashmap具体实现逻辑, Multi threads
 3. 实现一下JAVA的singleton 模式
 4. 算法题 2
 5. 算法题 3
 6. 你有什么想问我的么
 Over
 </code></pre>
-
+<pre><code>
+</code></pre>
