@@ -9,7 +9,7 @@
 * [Maximum Sum Contiguous Subarray Problem - Solved](https://github.com/shenweihai1/algorithms/wiki/Maximum-Sum-Contiguous-Subarray-Problem)
 * [Reverse a stack - Solved](https://github.com/shenweihai1/algorithms/wiki/Reverse-a-stack)
 * [N Sum Problem](https://github.com/shenweihai1/algorithms/wiki/n-sum-Problem)
-* [Sort an array - Doing](https://github.com/shenweihai1/algorithms/wiki/Sort)
+* [Sort an array](https://github.com/shenweihai1/algorithms/wiki/Sort)
 * [Several-algorithms-about-Tree](https://github.com/shenweihai1/algorithms/wiki/Several-algorithms-about-Tree)
 * [Balanced-Parenthesis - Solved](https://github.com/shenweihai1/algorithms/wiki/Balanced-Parenthesis)
 * [2-Queues => Stack-& 2-Stacks => Queue](https://github.com/shenweihai1/algorithms/wiki/2-Queues-=--Stack-&-2-Stacks-=--Queue)
