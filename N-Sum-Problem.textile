@@ -3,3 +3,35 @@
 ***
 
 *Answer*
+<pre><code>import java.util.Arrays ;
+// n = 2
+public class N_Sum {
+    private int[] Solution_2Sum(int [] input, int ssum) {
+        Arrays.sort(input);
+        int [] res = {0, 0} ;
+        if (input.length <= 1) {
+            return res ;
+        }
+        int i=0, j=input.length-1;
+        while (i < j) {
+            if (input[i] + input[j] > ssum) {
+                j-- ;
+            } else if (input[i] + input[j] < ssum) {
+                i ++ ;
+            } else {
+                res[0] = input[i] ;
+                res[1] = input[j] ;
+                j-- ;
+                i++ ;
+                return res ;
+            }
+        }
+        return res ;
+    }
+    public static void main(String args[]) {
+        N_Sum obj = new N_Sum() ;
+        int input [] = {12, 13, 4, 1, 5, 91} ;
+        System.out.println(Arrays.toString(obj.Solution_2Sum(input, 13)));
+    }
+}
+</code></pre>
