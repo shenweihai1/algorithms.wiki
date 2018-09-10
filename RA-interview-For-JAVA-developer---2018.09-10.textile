@@ -4,7 +4,7 @@
 3. 听力有待提高，好几次听不懂面试官的一些keywords，需要重复好几次，尤其需要适应印度的口音
 4. 最后询问自己是否有问题的时候, 不知道问啥，就问了一句我啥时候知道结果
 5. 口语不流利，这种重要的问题
-6.</code></pre>
+6. 白板写代码，写的不仔细，还是太紧张</code></pre>
 *具体过程*
 <pre><code>1. 说一下你自己的工作经验
 2. 我问一下JAVA相关的问题, java.util.collections, ArrayList, Hashmap具体实现逻辑, Multi threads, java中如何fork一个新thread
