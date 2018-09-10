@@ -91,4 +91,6 @@ public int getHeight(Node node) {
 2. 遍历链表remove掉不符合条件的element，同事把该元素add到arraylist里面
 3. 遍历arraylist组合成一个新链表
 4. 返回符合条件的两个链表</code></pre>
+*Result*
+
 
