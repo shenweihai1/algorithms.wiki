@@ -75,6 +75,37 @@ public class Sort {
 
 *Counting Sort*
 
+<pre><code>import java.util.Arrays;
+public class Sort {
+    private void Counting_Sort(int[] input) {
+        // just for integer
+        int mmin = Integer.MAX_VALUE, mmax = -Integer.MAX_VALUE ;
+        for (int i: input) {
+            mmin = i < mmin ? i: mmin ;
+            mmax = i > mmax ? i: mmax ;
+        }
+        int c[] = new int[mmax - mmin + 1] ;
+        for (int i: input) {
+            c[i - mmin] += 1 ;
+        }
+        int prev = 0 ;
+        for(int i = 0; i < mmax - mmin + 1; i++) {
+            c[i] = prev + c[i] ;
+            prev = c[i] ;
+        }
+        int b[] = new int[input.length] ;
+        for (int i = input.length - 1; i >=0; i--) {
+            b[c[input[i]-mmin]-1] = input[i] ;
+            c[input[i]-mmin] -= 1 ;
+        }
+        System.out.print(Arrays.toString(b)) ;
+    }
+    public static void main(String args[]) {
+        int input[] = {2, -3, 1, 2} ;
+        Sort obj = new Sort();
+        obj.Counting_Sort(input) ;
+    }
+}</code></pre>
 ***
 
 "Heap Sort Explanation":https://www.geeksforgeeks.org/heap-sort/
