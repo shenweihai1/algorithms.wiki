@@ -13,7 +13,7 @@ let
 "787. Cheapest Flights":https://leetcode.com/problems/cheapest-flights-within-k-stops/description/
 <pre><code>Using DP
 </code></pre>
-!https://raw.githubusercontent.com/shenweihai1/algorithms/master/787_Cheapest_flight_Solution.jpg(Quick Solution)!
+!https://raw.githubusercontent.com/shenweihai1/algorithms/master/787_Cheapest_Flights_Quick_Solution.png(Quick Solution)!
 <pre><code># using DFS
 min_w = 1000000
 def func(n, flights, src, dst, K, wx):
