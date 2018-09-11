@@ -1,5 +1,3 @@
-347, 813
-
 ***
 "324. Wiggle Sort":https://leetcode.com/problems/wiggle-sort-ii/description/ 
 !https://raw.githubusercontent.com/shenweihai1/algorithms/master/324_Wiggle_Sort_Solution.png(Quick Solution)!
