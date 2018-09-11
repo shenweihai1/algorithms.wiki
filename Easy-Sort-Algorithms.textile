@@ -69,10 +69,6 @@ public class Sort {
 
 ***
 
-*Heap Sort*
-
-***
-
 *Counting Sort*
 
 <pre><code>import java.util.Arrays;
@@ -108,6 +104,5 @@ public class Sort {
 }</code></pre>
 ***
 
-"Heap Sort Explanation":https://www.geeksforgeeks.org/heap-sort/
 "Quick Sort Explanation":http://www.techiedelight.com/quicksort/
 "Counting Sort Explanation":https://www.geeksforgeeks.org/counting-sort/
