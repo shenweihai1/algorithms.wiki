@@ -36,3 +36,33 @@ public class N_Sum {
     // n=3, 4, based the 2-sum solution
 }
 </code></pre>
+
+*Example Of 4-Sum by Python*
+<pre><code>def sum_4(arr):
+    new_arr = []
+    for i in range(0, len(arr)):
+        for j in range(i+1, len(arr)):
+            new_arr.append((i, j, arr[i] + arr[j]))
+    sorted_new_arr = sorted(new_arr, key=lambda i: i[2])
+    pairs = []
+    i, j = 0, len(sorted_new_arr)-1
+    while i < j:
+        m = sorted_new_arr[i][2] + sorted_new_arr[j][2]
+        if m > 0:
+            j = j - 1
+        elif m < 0:
+            i = i + 1
+        else:
+            pairs.append((i, j))
+            i = i + 1
+            j = j - 1
+    indexs = []
+    for new_i, new_j in pairs:
+        indexs.append(sorted([sorted_new_arr[new_i][0], sorted_new_arr[new_i][1],sorted_new_arr[new_j][0], sorted_new_arr[new_j][1]]))
+    indexs = [tuple(i) for i in indexs]
+    indexs = list(set(indexs))
+    for ttuple in indexs:
+        if len(list(set(ttuple))) == 4:
+            print "%s+%s+%s+%s=0" % (arr[ttuple[0]], arr[ttuple[1]], arr[ttuple[2]], arr[ttuple[3]])
+if __name__ == "__main__":
+    sum_4([1, 4, -5, 0, 2, 9, -1])</code></pre>
