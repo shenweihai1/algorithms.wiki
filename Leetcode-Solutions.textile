@@ -1,4 +1,35 @@
-179, 324, 347, 813
+324, 347, 813
+
+***
+"179. Largest Number":https://leetcode.com/problems/largest-number/description/ 
+!https://raw.githubusercontent.com/shenweihai1/algorithms/master/179_largest_number.png(Quick Solution)!
+<pre><code>class Solution(object):
+    def largestNumber(self, nums):
+        nums = ["%s" % i for i in nums]
+        for i, m in enumerate(nums):
+            for j, n in enumerate(nums[i+1:]):
+                j = j + i + 1 # update the index of j
+                if "{f}{s}".format(f=m, s=n) < "{f}{s}".format(f=n, s=m):
+                    nums[i], nums[j] = n, m
+                    m = n
+        is_zero = True # special for 0
+        for i in nums:
+            if i != '0':
+               is_zero = False
+        return "0" if is_zero else "".join(nums)
+if __name__ == "__main__":
+    obj = Solution()
+    print obj.largestNumber([3,30,34,5,9]) # 303 34 5 9
+    print obj.largestNumber([0, 0])
+    print obj.largestNumber([1, 0, 0])</code></pre>
+<pre><code># more elegant method
+class LargerNumKey(str):
+    def __lt__(x, y):
+        return x+y > y+x
+class Solution:
+    def largestNumber(self, nums):
+        largest_num = ''.join(sorted(map(str, nums), key=LargerNumKey))
+        return '0' if largest_num[0] == '0' else largest_num</code></pre>
 
 ***
 "799. Champagne Tower":https://leetcode.com/problems/champagne-tower/description/ 
