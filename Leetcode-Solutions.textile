@@ -1,0 +1,6 @@
+179, 324, 347, 787
+
+***
+"799. Champagne Tower":https://leetcode.com/problems/champagne-tower/description/
+<pre><code>Using DP, let a[i][j] = How much Champange go through the glass, i = the level of Tower, j = the first j glass in the level</code></pre>
+!https://raw.githubusercontent.com/shenweihai1/algorithms/master/799_Champagne_Tower_Solution.png(Quick Solution)!
