@@ -33,5 +33,6 @@ public class N_Sum {
         int input [] = {12, 13, 4, 1, 5, 91} ;
         System.out.println(Arrays.toString(obj.Solution_2Sum(input, 13)));
     }
+    // n=3, 4, based the 2-sum solution
 }
 </code></pre>
