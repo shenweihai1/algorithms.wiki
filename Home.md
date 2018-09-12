@@ -2,6 +2,7 @@
 * [Leetcode Solutions](https://github.com/shenweihai1/algorithms/wiki/Leetcode-Solutions)
 * [The Beauty Of Programming](https://github.com/shenweihai1/algorithms/wiki/The-Beauty-Of-Programming)
 * [100 Programming Problems Series](https://github.com/shenweihai1/algorithms/wiki/100-Programming-Problems-Series)
+* [Find the top k In the array](https://github.com/shenweihai1/algorithms/wiki/Top-k-In-the-array)
 * [Several algorithms about Trees](https://github.com/shenweihai1/algorithms/wiki/Several-algorithms-about-Tree)
 ***
 * [RA interview For JAVA developer 2018.09-10](https://github.com/shenweihai1/algorithms/wiki/RA-interview-For-JAVA-developer---2018.09-10)
