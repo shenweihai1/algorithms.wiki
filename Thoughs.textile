@@ -1,0 +1,19 @@
+*BFS - Depth First Search*
+<pre><code>void DFS(node) {
+    visit node ;
+    // visit adjacent nodes
+    for node(i) -> 0... m
+      DFS(node(i)) ;
+}</code></pre>
+
+*BFS - Breadth First Search*
+<pre><code>void BFS(node) {
+    Q = {node}; // initialize a Queue
+    while (Q is not empty) {
+        u = Q.pop() ;
+        visit u ;
+        // add adjacent nodes
+        for node(i) -> 0...m
+            Q.push(node(i))
+    }
+}</code></pre>
