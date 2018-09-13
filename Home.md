@@ -9,7 +9,7 @@
 ***
 * [Longest Common Subsequence Problem (LCS-Problem) - Solved](https://github.com/shenweihai1/algorithms/wiki/Longest-Common-Subsequence-Problem-(LCS-Problem))
 * [Dutch National Flag Problem](https://github.com/shenweihai1/algorithms/wiki/Dutch-national-flag-problem)
-* [Find a median By O(n)](https://github.com/shenweihai1/algorithms/wiki/Find-a-median-By-O(n))
+* [Find a median By O(n) - Solved](https://github.com/shenweihai1/algorithms/wiki/Find-a-median-By-O(n))
 * [Longest Common Substring - Solved](https://github.com/shenweihai1/algorithms/wiki/Longest-Common-Substring)
 * [Longest Increasing Subsequence-Problem-(LIS-Problem) - Solved](https://github.com/shenweihai1/algorithms/wiki/Longest-Increasing-Subsequence-Problem-(LIS-Problem))
 * [Maximum Sum Contiguous Subarray Problem - Solved](https://github.com/shenweihai1/algorithms/wiki/Maximum-Sum-Contiguous-Subarray-Problem)
