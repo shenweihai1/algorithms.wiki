@@ -1,1 +1,1 @@
-*Find a median By O(n)* 
+ <pre><code>Given an array of interger numbers and find a median element</code></pre>
