@@ -88,7 +88,7 @@ public int getHeight(Node node) {
 *给定一个链表同时给定一个prefix，返回两个链表一个是符合条件的(必须通过remove element的方式)，另一个是不符合条件的元素组成的链表。*
 <pre><code>时间有限说了思路
 1. 新建一个arraylist专门用于存放不符合条件的element
-2. 遍历链表remove掉不符合条件的element，同事把该元素add到arraylist里面
+2. 遍历链表remove掉不符合条件的element，同时把该元素add到arraylist里面
 3. 遍历arraylist组合成一个新链表
 4. 返回符合条件的两个链表</code></pre>
 
