@@ -1,0 +1,1 @@
+*Problem* <pre><code>We let the numbers only contain the prime number 2, 3, 5 as dividers are Ugly Numbers, like 6, 8 are Ugly Numbers, but 14 is not, because it contains the divider 7. Find the 1500th ugly number in order from small to large.</code></pre>
