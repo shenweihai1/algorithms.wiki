@@ -68,7 +68,40 @@ class Node {
         this.val = val ;
     }
 }
+class BST {
+    BST left ;
+    BST right ;
+    int val ;
+    BST(int val) {
+        this.val = val ;
+    }
+}
 public class RA_20180910 {
+    private int Height(BST root, int value) {
+        if (root == null) {
+            return -1 ;
+        }
+        if (root.val == value) {
+            return getHeightByNode(root) ;
+        } else {
+            int l_n = Height(root.left, value) ;
+            int r_n = Height(root.right, value) ;
+            if (l_n == -1 && r_n == -1) {
+                return -1 ;
+            } else {
+                return Math.max(l_n, r_n) ;
+            }
+        }
+    }
+    private int getHeightByNode(BST root) {
+        if (root == null) {
+            return 0 ;
+        }
+        if (root.left == null && root.right == null) {
+            return 1 ;
+        }
+        return Math.max(getHeightByNode(root.left), getHeightByNode(root.right)) + 1 ;
+    }
     private Node[] removeByNode(Node root, String prefix) {
         if (root == null) {
             return null ;
@@ -123,6 +156,20 @@ public class RA_20180910 {
         Node [] res = obj.removeByNode(a, "Jo");
         obj.printfByNode(res[0]) ;
         obj.printfByNode(res[1]) ;
+        BST a1 = new BST(1) ;
+        BST a2 = new BST(2) ;
+        BST a3 = new BST(3) ;
+        BST a4 = new BST(4) ;
+        BST a5 = new BST(5) ;
+        BST a6 = new BST(6) ;
+        BST a7 = new BST(7) ;
+        a1.left = a2;
+        a1.right = a3;
+        a3.left = a4;
+        a3.right = a5;
+        a5.left = a6;
+        a6.right = a7 ;
+        System.out.print(obj.Height(a1, 31));
     }
 }
 </code></pre>
