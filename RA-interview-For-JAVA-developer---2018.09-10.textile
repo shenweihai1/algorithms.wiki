@@ -20,8 +20,7 @@
 Over
 </code></pre>
 *单例模式*
-<pre><code>
-// 面试时候我写下的代码
+<pre><code>// 面试时候我写下的代码
 public class Singleton {
 	private static Singleton sl = null ;
 	public Singleton getInstance() {
