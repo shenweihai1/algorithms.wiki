@@ -31,20 +31,7 @@ public class Singleton {
 		return Singleton.sl ;
 	}
 }
-// 他提点了两句，1.这个外部用户可以new一个instance吗? 2. 有可能会产生多个实例吗?
-// 然后我重新写的代码
-public class Singleton {
-	private void Singleton() {} ;
-	private static Singleton sl = null ;
-	public static Singleton getInstance() {
-		synchronized {  
-			if (Singleton.sl == null) {
-				Singleton.sl = new Singleton() ;
-			}
-		}
-		return Singleton.sl ;
-	}
-}
+// 面试官提了两个问题: 1.这个外部用户可以new一个instance吗? 2. 有可能会产生多个实例吗?
 </code></pre>
 *求BST的树的高度, 给定树的root node以及一个整数k, 求node k的树的高度。如果k不存在返回-1*
 <pre><code>// 面试时候我写下的代码
@@ -65,27 +52,7 @@ public int getHeight(Node node) {
 	}
 	return max(getHeight(node.left), getHeight(node.right)) + 1; 
 }
-// 他说了两句，1.我让返回-1 2. 这个是二叉搜索树
-// 然后我重新写的代码
-public Node[] Height(Node node, int k) {
-	if (node == null) {
-		return -1 ;
-	}
-	if (node.value == k) {
-		return getHeight(node) ;
-	} else if (node.value > k) {
-		return Height(node.left, k) ;
-	} else {
-		return Height(node.right, k) ;
-	}
-	return -1 ;
-}
-public int getHeight(Node node) {
-	if (node == null) {
-		return 0 ;
-	}
-	return max(getHeight(node.left), getHeight(node.right)) + 1; 
-}</code></pre>
+// 面试官提了两个问题 1.如果不存在返回-1 2. 这个是二叉搜索树</code></pre>
 
 *给定一个链表同时给定一个prefix，返回两个链表一个是符合条件的(必须通过remove element的方式)，另一个是不符合条件的元素组成的链表。*
 <pre><code>时间有限说了思路 (这个思路不够好，因为删除列表完全可以不使用额外的ArrayList存储结构)
@@ -93,8 +60,7 @@ public int getHeight(Node node) {
 2. 遍历链表remove掉不符合条件的element，同时把该元素add到arraylist里面
 3. 遍历arraylist组合成一个新链表
 4. 返回符合条件的两个链表
-</code></pre>
-<pre><code>// define a Node structure
+</code></pre><pre><code>// define a Node structure
 class Node {
     Node next ;
     String val ;
