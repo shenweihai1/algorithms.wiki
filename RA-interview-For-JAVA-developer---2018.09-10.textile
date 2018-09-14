@@ -33,7 +33,7 @@ public class Singleton {
 }
 // 面试官提了两个问题: 1.这个外部用户可以new一个instance吗? 2. 有可能会产生多个实例吗?
 </code></pre>
-*求BST的树的高度, 给定树的root node以及一个整数k, 求node k的树的高度。如果k不存在返回-1*
+*求BST的树的高度, 给定树的root node以及一个整数k, 求node k的树的高度。如果k不存在返回-1 (就算真当做普通二叉树，这种写法也不对)*
 <pre><code>// 面试时候我写下的代码
 public Node[] Height(Node node, int k) {
 	if (node == null) {
