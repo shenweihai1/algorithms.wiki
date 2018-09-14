@@ -5,7 +5,8 @@
 4. 最后询问自己是否有问题的时候, 不知道问啥，就问了一句我啥时候知道结果
 5. 口语不流利，这种重要的问题
 6. 白板写代码，写的不仔细，还是太紧张
-7. 重新思考了代码逻辑和实现细节, 面试还是不合格! </code></pre>
+7. 这次面试还是很容易但是写的时候容易出问题 - 大忌, 沉下心绝对可以写的完全正确
+8. 重新思考了代码逻辑和实现细节, 面试还是不合格! </code></pre>
 *具体过程*
 <pre><code>1. 说一下你自己的工作经验
 2. 我问一下JAVA相关的问题
@@ -87,13 +88,81 @@ public int getHeight(Node node) {
 }</code></pre>
 
 *给定一个链表同时给定一个prefix，返回两个链表一个是符合条件的(必须通过remove element的方式)，另一个是不符合条件的元素组成的链表。*
-<pre><code>时间有限说了思路
+<pre><code>时间有限说了思路 (这个思路不够好，因为删除列表完全可以不使用额外的ArrayList存储结构)
 1. 新建一个arraylist专门用于存放不符合条件的element
 2. 遍历链表remove掉不符合条件的element，同时把该元素add到arraylist里面
 3. 遍历arraylist组合成一个新链表
-4. 返回符合条件的两个链表</code></pre>
+4. 返回符合条件的两个链表
+</code></pre>
+<pre><code>// define a Node structure
+class Node {
+    Node next ;
+    String val ;
+    Node(String val) {
+        this.val = val ;
+    }
+}
+public class RA_20180910 {
+    private Node[] removeByNode(Node root, String prefix) {
+        if (root == null) {
+            return null ;
+        }
+        // deleted listed
+        Node d_p = new Node("") ; // deleted moving pointer
+        Node d_h = d_p ;  // initialize the empty header of deleted linked list
+        // if the first node needs to be deleted
+        if (root.val.startsWith(prefix)) {
+            // assign for deleted linked list and non-deleted linked list
+            d_p.next = root ;
+            d_p = d_p.next ;
+            root = root.next ;
+        }
+        Node p = root, q = root.next ;
+        while (q != null) {
+            if (q.val.startsWith(prefix)) {
+                d_p.next = q ;
+                d_p = d_p.next ;
+                p.next = q.next ;
+                q = q.next ;
+            } else {
+                p = p.next ;
+                q = q.next ;
+            }
+        }
+        // for deleted linked list, the first node should not be included, and the next of last node should be null
+        d_p.next = null ;
+        return new Node[] {root, d_h.next};
+    }
+    private void printfByNode(Node root) {
+        while (root != null) {
+            System.out.print(root.val + " ") ;
+            root = root.next ;
+        }
+        System.out.println("");
+    }
+    public static void main(String args[]) {
+        Node a = new Node("Joh") ;
+        Node b = new Node("Tx") ;
+        Node c = new Node("Johh") ;
+        Node d = new Node("no") ;
+        Node e = new Node("eat") ;
+        Node f = new Node("fix") ;
+        a.next = b ;
+        b.next = c ;
+        c.next = d ;
+        d.next = e ;
+        e.next = f ;
+        RA_20180910 obj = new RA_20180910() ;
+        // obj.printfByNode(a) ;
+        Node [] res = obj.removeByNode(a, "Jo");
+        obj.printfByNode(res[0]) ;
+        obj.printfByNode(res[1]) ;
+    }
+}
+</code></pre>
 
 ***
+
 *Result*
 
 
