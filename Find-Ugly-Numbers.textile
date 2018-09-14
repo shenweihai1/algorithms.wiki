@@ -1,3 +1,29 @@
 *Problem* <pre><code>We let the numbers only contain the prime number 2, 3, 5 as dividers are Ugly Numbers, 
 like 6, 8 are Ugly Numbers, but 14 is not, because it contains the divider 7. 
-Find the 1500th ugly number in order from small to large.</code></pre>
+Find the 1500th ugly number in order from small to large.</code></pre>!https://raw.githubusercontent.com/shenweihai1/algorithms/master/Find_ugly_numbers_solution.png!<pre><code>public class Find_Ugly_Number {
+    private int Solution(int n) {
+        int tag2 = 0, tag3 = 0, tag5 = 0 ;
+        int q[] = new int[n+1] ;
+        q[0] = 1 ;
+        for (int i = 1; i <= n; i++) {
+            q[i] = Math.min(2*q[tag2], Math.min(3*q[tag3], 5*q[tag5])) ;
+            while(2*q[tag2] <= q[i]) {
+                tag2 ++ ;
+            }
+            while(3*q[tag3] <= q[i]) {
+                tag3 ++ ;
+            }
+            while(5*q[tag5] <= q[i]) {
+                tag5 ++ ;
+            }
+        }
+       return q[n] ;
+    }
+    public static void main(String args[]) {
+        Find_Ugly_Number obj = new Find_Ugly_Number() ;
+        for (int i = 1; i <= 100; i ++) {
+            System.out.print(obj.Solution(i) + " ");
+        }
+    }
+}
+</code></pre>
