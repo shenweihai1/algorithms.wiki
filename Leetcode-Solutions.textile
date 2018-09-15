@@ -1,3 +1,61 @@
+***
+"886. Bipartition":https://leetcode.com/problems/possible-bipartition/description/
+!https://raw.githubusercontent.com/shenweihai1/algorithms/master/886_Bipartition_Solution.png!
+<pre><code>import java.util.Arrays;
+public class BiPartition {
+    private boolean Solution(int N, int [][]dislikes) {
+        int tag [] = new int[N+1] ;  // -1: no-used, 0: red, 1: blue
+        Arrays.fill(tag, -1);
+        for (int i = 1; i <= N; i ++) {
+            // not visited
+            if (tag[i] == -1) {
+                int res = Graph(i, 0, tag, dislikes) ;
+                if (res == -1) {
+                    return false ;
+                }
+            }
+        }
+        return true ;
+    }
+    private int Graph(int v, int marked, int []tag, int [][]dislikes) {
+        // visit current node
+        if (tag[v] != -1 && tag[v] != marked) {
+            return -1 ;
+        }
+        tag[v] = marked ;
+        // find all neighbors
+        for (int []row: dislikes) {
+            int a = row[0] ;
+            int b = row[1] ;
+            // the neighbor
+            int neighbor = -1 ;
+            if (a == v) {
+                neighbor = b;
+            } else if (b == v) {
+                neighbor = a ;
+            }
+            if (neighbor != -1) {
+                // visit neighbor
+                if (tag[neighbor] != -1 && tag[neighbor] != (1-marked)) {
+                    return -1 ;
+                }
+                if (tag[neighbor] == -1) {
+                    int res = Graph(neighbor, 1-marked, tag, dislikes) ;
+                    if (res == -1) {
+                        return -1 ;
+                    }
+                }
+            }
+        }
+        return 0 ;
+    }
+    public static void main(String args[]) {
+        BiPartition obj = new BiPartition() ;
+        int [][] dislikes = {{1, 2}, {1, 3}, {2, 4}};
+        System.out.print(obj.Solution(4, dislikes));
+    }
+}
+</code></pre>
 
 ***
 "518. Coin Change":https://leetcode.com/problems/coin-change-2/description/
