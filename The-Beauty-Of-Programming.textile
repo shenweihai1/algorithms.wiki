@@ -1,0 +1,29 @@
+* 3.3 Calculate the Similarity of String
+*the situation is easy here, but we should avoid repeatedly evoking the function*
+<pre><code>def Solution(a, b, matrix):
+    if a == "" or b == "":
+        return max(len(a), len(b))
+    if a[0] == b[0]:
+        return Solution(a[1:], b[1:], matrix)
+    else:
+        if (a[1:], b) in matrix:
+            p1 = matrix[(a[1:], b)]
+        else:
+            p1 = Solution(a[1:], b, matrix)
+            matrix[(a[1:], b)] = p1
+        if (a[1:], b[1:]) in matrix:
+            p2 = matrix[(a[1:], b[1:])]
+        else:
+            p2 = Solution(a[1:], b[1:], matrix)
+            matrix[(a[1:], b[1:])] = p1
+        if (a, b[1:]) in matrix:
+            p3 = matrix[(a, b[1:])]
+        else:
+            p3 = Solution(a, b[1:], matrix)
+            matrix[(a, b[1:])] = p1
+        return 1 + min(p1, p2, p3)
+if __name__ == "__main__":
+    print Solution("alutdon", "abcde", {})
+</code></pre>
+
+!https://raw.githubusercontent.com/shenweihai1/algorithms/master/Calculate_Similarity.png!
