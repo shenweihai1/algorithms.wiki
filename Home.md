@@ -5,9 +5,6 @@
 * [Find the top k In the array](https://github.com/shenweihai1/algorithms/wiki/Top-k-In-the-array)
 * [Several algorithms about Trees](https://github.com/shenweihai1/algorithms/wiki/Several-algorithms-about-Tree)
 * [Thoughs](https://github.com/shenweihai1/algorithms/wiki/Thoughs)
-***
-* [RA interview For JAVA developer 2018.09-10](https://github.com/shenweihai1/algorithms/wiki/RA-interview-For-JAVA-developer---2018.09-10)
-***
 * [Longest Common Subsequence Problem (LCS-Problem) - Solved](https://github.com/shenweihai1/algorithms/wiki/Longest-Common-Subsequence-Problem-(LCS-Problem))
 * [Dutch National Flag Problem - Solved](https://github.com/shenweihai1/algorithms/wiki/Dutch-national-flag-problem)
 * [Find a median By O(n) - Solved](https://github.com/shenweihai1/algorithms/wiki/Find-a-median-By-O(n))
