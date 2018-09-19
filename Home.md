@@ -1,7 +1,7 @@
 ***
 * [Leetcode Solutions](https://github.com/shenweihai1/algorithms/wiki/Leetcode-Solutions)
 * [The Beauty Of Programming](https://github.com/shenweihai1/algorithms/wiki/The-Beauty-Of-Programming)
-* [Find ugly numbers](https://github.com/shenweihai1/algorithms/wiki/Find-Ugly-Numbers)
+* [Find ugly numbers - Solved](https://github.com/shenweihai1/algorithms/wiki/Find-Ugly-Numbers)
 * [Find the top k In the array](https://github.com/shenweihai1/algorithms/wiki/Top-k-In-the-array)
 * [Several algorithms about Trees](https://github.com/shenweihai1/algorithms/wiki/Several-algorithms-about-Tree)
 * [Thoughs](https://github.com/shenweihai1/algorithms/wiki/Thoughs)
