@@ -26,3 +26,4 @@ public class Two_way_partition {
     }
 }
 </code></pre>
+!https://raw.githubusercontent.com/shenweihai1/algorithms/master/2_way_partition_solution.png!
