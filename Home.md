@@ -9,7 +9,7 @@
 * [RA interview For JAVA developer 2018.09-10](https://github.com/shenweihai1/algorithms/wiki/RA-interview-For-JAVA-developer---2018.09-10)
 ***
 * [Longest Common Subsequence Problem (LCS-Problem) - Solved](https://github.com/shenweihai1/algorithms/wiki/Longest-Common-Subsequence-Problem-(LCS-Problem))
-* [Dutch National Flag Problem](https://github.com/shenweihai1/algorithms/wiki/Dutch-national-flag-problem)
+* [Dutch National Flag Problem - Solved](https://github.com/shenweihai1/algorithms/wiki/Dutch-national-flag-problem)
 * [Find a median By O(n) - Solved](https://github.com/shenweihai1/algorithms/wiki/Find-a-median-By-O(n))
 * [Longest Common Substring - Solved](https://github.com/shenweihai1/algorithms/wiki/Longest-Common-Substring)
 * [Longest Increasing Subsequence-Problem-(LIS-Problem) - Solved](https://github.com/shenweihai1/algorithms/wiki/Longest-Increasing-Subsequence-Problem-(LIS-Problem))
