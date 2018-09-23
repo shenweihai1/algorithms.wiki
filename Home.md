@@ -6,6 +6,7 @@
 * [Several algorithms about Trees](https://github.com/shenweihai1/algorithms/wiki/Several-algorithms-about-Tree)
 * [Thoughs](https://github.com/shenweihai1/algorithms/wiki/Thoughs)
 * [Longest Common Subsequence Problem (LCS-Problem) - Solved](https://github.com/shenweihai1/algorithms/wiki/Longest-Common-Subsequence-Problem-(LCS-Problem))
+* [Regular Expression](https://github.com/shenweihai1/algorithms/wiki/Regular-Expression)
 * [Dutch National Flag Problem - Solved](https://github.com/shenweihai1/algorithms/wiki/Dutch-national-flag-problem)
 * [Find a median By O(n) - Solved](https://github.com/shenweihai1/algorithms/wiki/Find-a-median-By-O(n))
 * [Longest Common Substring - Solved](https://github.com/shenweihai1/algorithms/wiki/Longest-Common-Substring)
