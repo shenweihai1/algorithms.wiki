@@ -1,4 +1,3 @@
-* 3.3 Calculate the Similarity of String
 *the situation is easy here, but we should avoid repeatedly evoking the function*
 <pre><code>def Solution(a, b, matrix):
     if a == "" or b == "":
