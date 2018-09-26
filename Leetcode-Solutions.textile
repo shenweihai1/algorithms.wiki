@@ -4,6 +4,11 @@
 !https://raw.githubusercontent.com/shenweihai1/algorithms/master/516_Palindromic.png!
 
 ***
+"301. Remove Invalid Parentheses":https://leetcode.com/problems/remove-invalid-parentheses/description/
+!https://raw.githubusercontent.com/shenweihai1/algorithms/master/301_solution1.png!
+!https://raw.githubusercontent.com/shenweihai1/algorithms/master/301_solution2.png!
+
+***
 "886. Bipartition":https://leetcode.com/problems/possible-bipartition/description/
 !https://raw.githubusercontent.com/shenweihai1/algorithms/master/886_Bipartition_Solution.png!
 
