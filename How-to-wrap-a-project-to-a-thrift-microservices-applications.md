@@ -18,7 +18,7 @@ service XService {
    calculateResponse calculate(1: calculateRequest)
 }</code></pre>
 
-#### 3. generate a server code in Python
+#### 3. generate server && client code in Python automatically
 <pre><code># thrift server will generate the whole code automatically
 # thrift --gen py tutorial.thrift
 
