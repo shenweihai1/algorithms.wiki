@@ -6,7 +6,8 @@ def calculate(a, b):
 #### 1. Download && Build Thrift 
 I tend to install thrift server on Centos, but you can find other ways [here](https://thrift.apache.org/docs/install/centos) 
 #### 2. Write a thrift file (equivalent to the interface)
-<pre><code>service XService {
+<pre><code># x.thrift
+service XService {
    struct calculateRequest {
        1: required i32 a;
        2: required i32 b;
