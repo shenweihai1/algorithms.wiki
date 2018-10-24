@@ -3,6 +3,10 @@
 初步想法肯定把大的减小，把小的增大，最次也是同时增大或者同时减小，不存在把小的减小反而把大的增大，想到这一步就好做了, 我们先将A排序，然后将若干个大的减小，剩下的小的增大，但是具体将多少个大的减小呢，这个我们不能确定，所以我们得依次遍历
 
 ***
+"528: Random Pick with Weight":https://leetcode.com/problems/random-pick-with-weight/description/
+!https://raw.githubusercontent.com/shenweihai1/algorithms/master/528_sol.png!
+
+***
 "236. Lowest Common Ancestor of a Binary Tree":https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/description/
 !https://raw.githubusercontent.com/shenweihai1/algorithms/master/236_Solution.png!
 
@@ -53,20 +57,4 @@ let
 <pre><code>Using DP
 </code></pre>
 !https://raw.githubusercontent.com/shenweihai1/algorithms/master/787_Cheapest_Flights_Quick_Solution.png(Quick Solution)!
-<pre><code># using DFS
-min_w = 1000000
-def func(n, flights, src, dst, K, wx):
-    global min_w
-    if dst == src:
-        min_w = wx if wx < min_w else min_w
-    if K < 0:
-        return
-    tmps = []
-    for ssrc, ddst, w in flights:
-        if ddst == dst:
-            tmps.append((ssrc, w))
-    for ssrc, w in tmps:
-        func(n, flights, src, ssrc, K - 1, wx + w)
-if __name__ == "__main__":
-    func(3, [[0,1,100],[1,2,100],[0,2,500]], 0, 2, 1, 0)
-    print min_w</code></pre>
+</code></pre>
