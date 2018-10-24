@@ -17,4 +17,16 @@ print sum([(list(combinations(input, i))) for i in range(len(input) + 1)], [])
 
 print sum([[1, 2, 3], [2, 3, 4]], [])
 # [1, 2, 3, 2, 3, 4]
+
+import random
+print random.randint(1, 3) # a <= N <= b
+
+import bisect
+ac = [1, 1, 2, 3]
+print bisect.bisect_left(ac, 2.9)  # 3
+print bisect.bisect_left(ac, 3) # 3
+print bisect.bisect_left(ac, 3.1) # 4
+print bisect.bisect_left(ac, 0.9)  # 0
+print bisect.bisect_left(ac, 1) # 0
+print bisect.bisect_left(ac, 1.1) # 2
 </code></pre>
