@@ -23,3 +23,7 @@
 "926.Flip String to Monotone Increasing":https://leetcode.com/problems/flip-string-to-monotone-increasing/
 !https://raw.githubusercontent.com/shenweihai1/algorithms/master/926_sol.png!
 
+***
+"927.Three Equal Parts":https://leetcode.com/problems/three-equal-parts/description/
+!https://raw.githubusercontent.com/shenweihai1/algorithms/master/927_sol.png!
+
