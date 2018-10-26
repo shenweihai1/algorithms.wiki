@@ -67,4 +67,8 @@ print dict(zip(ac, bc))  # {1: 2, 2: 3, 3: 4}
 A = [[1, 2], [3, 4], [5, 6]]
 print sum(A, [])
 print [c for l in A for c in l if c > 1]
+
+# using lambda
+pow = lambda x: x ** 2
+print pow(8) # 64
 </code></pre>
