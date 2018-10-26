@@ -58,4 +58,13 @@ print map(lambda x: x[1], ac) # [2, 3]
 # filter 
 ac = xrange(-5, 5)
 print filter(lambda x: x >= 0, ac)  # [0, 1, 2, 3, 4]
+
+ac = [1, 2, 3]
+bc = [2, 3, 4]
+print dict(zip(ac, bc))  # {1: 2, 2: 3, 3: 4}
+
+# 列表展开
+A = [[1, 2], [3, 4], [5, 6]]
+print sum(A, [])
+print [c for l in A for c in l if c > 1]
 </code></pre>
