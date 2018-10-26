@@ -18,3 +18,8 @@
 "907. Sum of Subarray Minimums":https://leetcode.com/problems/sum-of-subarray-minimums/description/
 使用单调堆栈来做，思考其具体逻辑很重要。对于A[i]，求出从i-1开始连续大于A[i]的个数记做l, 从i+1开始连续大于等于A[i]的个数记做r, 则所有子数组中A[i]作为最小值得个数为 (l * r + l + r + 1)
 !https://raw.githubusercontent.com/shenweihai1/algorithms/master/907_sol.png!
+
+***
+"926.Flip String to Monotone Increasing":https://leetcode.com/problems/flip-string-to-monotone-increasing/
+!https://raw.githubusercontent.com/shenweihai1/algorithms/master/926_sol.png!
+
