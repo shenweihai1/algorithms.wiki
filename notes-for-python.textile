@@ -45,4 +45,8 @@ a, b = b, a
 a = [1, 2, 3]
 b = [2, 3, 4]
 print [(i, j) for i in a for j in b if i > 1 and j > 2]  # [(2, 3), (2, 4), (3, 3), (3, 4)]
+
+# find the most frequent element
+A = [1,2,3,4,2,2,3,1,4,4,4]
+print max(set(test), key=A.count) # count if the function
 </code></pre>
