@@ -71,4 +71,19 @@ print [c for l in A for c in l if c > 1]
 # using lambda
 pow = lambda x: x ** 2
 print pow(8) # 64
+
+# 操作集合
+A = {1, 2, 3}
+B = {3, 4, 5}
+print A | B  # set([1, 2, 3, 4, 5])
+print A & B  # set([3])
+print A - B  # set([1, 2])
+print B - A  # set([4, 5])
+
+# 操作计数
+A = collections.Counter([1, 2, 2])
+B = collections.Counter([1, 2, 2, 4, 5, 2, 4])
+# cnt <= 0 直接会去除
+print A + B  # Counter({2: 5, 1: 2, 4: 2, 5: 1})
+print B - A  # Counter({4: 2, 2: 1, 5: 1})
 </code></pre>
