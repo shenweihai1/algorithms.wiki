@@ -86,4 +86,10 @@ B = collections.Counter([1, 2, 2, 4, 5, 2, 4])
 # cnt <= 0 直接会去除
 print A + B  # Counter({2: 5, 1: 2, 4: 2, 5: 1})
 print B - A  # Counter({4: 2, 2: 1, 5: 1})
+
+# 比较重要的一个, 排序字典
+A = dict(("%s" % x, x) for x in range(5))
+print A # {'1': 'v', '0': 'v', '3': 'v', '2': 'v', '4': 'v'}
+A = collections.OrderedDict(("%s" % x, "v") for x in range(10))
+print A # OrderedDict([('0', 'v'), ('1', 'v'), ('2', 'v'), ('3', 'v'), ('4', 'v')])
 </code></pre>
