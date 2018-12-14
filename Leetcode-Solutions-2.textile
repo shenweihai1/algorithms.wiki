@@ -27,3 +27,14 @@
 "927.Three Equal Parts":https://leetcode.com/problems/three-equal-parts/description/
 !https://raw.githubusercontent.com/shenweihai1/algorithms/master/927_sol.png!
 
+***
+"208.前缀树":https://leetcode.com/problems/implement-trie-prefix-tree/
+!https://raw.githubusercontent.com/shenweihai1/algorithms/master/208_Sol.png!
+
+***
+"745: 前后缀搜索":https://leetcode.com/problems/prefix-and-suffix-search/
+!https://raw.githubusercontent.com/shenweihai1/algorithms/master/745_Sol.png!
+
+***
+"813.均分和最大问题":https://leetcode.com/problems/largest-sum-of-averages/
+!https://raw.githubusercontent.com/shenweihai1/algorithms/master/813_Sol.png!
