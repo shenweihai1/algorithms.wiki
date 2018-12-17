@@ -46,3 +46,7 @@
 ***
 "934.Shortest bridge":https://leetcode.com/problems/shortest-bridge/
 !https://raw.githubusercontent.com/shenweihai1/algorithms/master/934_Sol.png!
+
+***
+"847.Shortest bridge":https://leetcode.com/problems/shortest-path-visiting-all-nodes
+!https://raw.githubusercontent.com/shenweihai1/algorithms/master/847_Sol.png!
