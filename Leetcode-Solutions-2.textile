@@ -42,3 +42,7 @@
 ***
 "863.距离K的所有Nodes":https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/
 !https://raw.githubusercontent.com/shenweihai1/algorithms/master/863_Sol.png!
+
+***
+"934.Shortest bridge":https://leetcode.com/problems/shortest-bridge/
+!https://raw.githubusercontent.com/shenweihai1/algorithms/master/934_Sol.png!
