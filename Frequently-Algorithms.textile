@@ -16,6 +16,5 @@ A = [1, 6, 11, 5, 2, 4, 2, 23, 4, 9, 32, 13]
 print(min_difference(A))</code></pre>
 
 ***
-*非递归遍历树*
-# http://www.cnblogs.com/dolphin0520/archive/2011/08/25/2153720.html
+*非递归遍历树* http://www.cnblogs.com/dolphin0520/archive/2011/08/25/2153720.html
 !https://raw.githubusercontent.com/shenweihai1/algorithms/master/un_recursion_tree.png!
