@@ -1,3 +1,17 @@
 ***
-Find the minimal difference of two subsets in the given array, "desc":https://www.geeksforgeeks.org/partition-a-set-into-two-subsets-such-that-the-difference-of-subset-sums-is-minimum/
+*using DP* Find the minimal difference of two subsets in the given array, "desc":https://www.geeksforgeeks.org/partition-a-set-into-two-subsets-such-that-the-difference-of-subset-sums-is-minimum/
 !https://raw.githubusercontent.com/shenweihai1/algorithms/master/difference_two_subsets.png!
+<pre><code>def min_difference(A):
+    return abs(2 * recursion(A, 0, sum(A) / 2) - sum(A))
+
+def recursion(A, idx, rest):
+    if idx == len(A) - 1:
+        return A[idx] if abs(A[idx] - rest) < abs(rest) else 0
+
+    l = A[idx] + recursion(A, idx + 1, rest - A[idx])
+    r = recursion(A, idx + 1, rest)
+    return r if abs(l - rest) > abs(r - rest) else l
+
+A = [1, 6, 11, 5, 2, 4, 2, 23, 4, 9, 32, 13]
+print(min_difference(A))
+</code></pre>
