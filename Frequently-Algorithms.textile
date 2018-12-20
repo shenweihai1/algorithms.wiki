@@ -13,5 +13,4 @@ def recursion(A, idx, rest):
     return r if abs(l - rest) > abs(r - rest) else l
 
 A = [1, 6, 11, 5, 2, 4, 2, 23, 4, 9, 32, 13]
-print(min_difference(A))
-</code></pre>
+print(min_difference(A))</code></pre>
