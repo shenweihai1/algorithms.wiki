@@ -1,0 +1,33 @@
+<pre><code>import sys
+import heapq
+
+class TopKHeap(object):
+    def __init__(self, k):
+        self.k = k
+        self.data = []
+
+    def push(self, elem):
+        if len(self.data) < self.k:
+            heapq.heappush(self.data, elem)
+        else:
+            topk_small = self.data[0]
+            if elem > topk_small:
+                # Pop and return the smallest item from the heap, and also push the new item. The heap size doesn’t change
+                heapq.heapreplace(self.data, elem)  
+
+    def topk(self):
+        return self.data
+
+
+def main():
+    list_num = [1, 2, 10, 4, 5, 6, 7, 8, 9]
+    th = TopKHeap(5)
+
+    for i in list_num:
+        th.push(i)
+
+    print th.topk()
+
+if __name__ == "__main__":
+    main()
+</code></pre>
