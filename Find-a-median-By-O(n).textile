@@ -1,3 +1,0 @@
-<pre><code>Given an array of integer numbers and find a median element
-
-using the kind of Quick Sort algorithm</code></pre>
