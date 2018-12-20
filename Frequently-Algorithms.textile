@@ -18,3 +18,7 @@ print(min_difference(A))</code></pre>
 ***
 *非递归遍历树* http://www.cnblogs.com/dolphin0520/archive/2011/08/25/2153720.html
 !https://raw.githubusercontent.com/shenweihai1/algorithms/master/un_recursion_tree.png!
+
+***
+*Regular expression，注意使用递归解决问题，不然答案会比较长* 
+!https://github.com/shenweihai1/algorithms/blob/master/regular_Sol.png!
