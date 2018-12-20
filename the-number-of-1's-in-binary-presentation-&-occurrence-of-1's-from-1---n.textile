@@ -16,3 +16,6 @@ def count(num):
     return cnt
 print count(-5)</code></pre>
 
+*1-n, n个数中1出现的次数*
+!https://raw.githubusercontent.com/shenweihai1/algorithms/master/1_s_number.png!
+
