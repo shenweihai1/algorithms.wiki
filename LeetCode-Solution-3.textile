@@ -1,3 +1,16 @@
 ***
 "901.Online Stock Span":https://leetcode.com/problems/online-stock-span/
 !https://raw.githubusercontent.com/shenweihai1/algorithms/master/901_Sol.png!
+
+***
+*implement pow(x, n)*
+<pre><code>class Solution(object):
+    def myPow(self, x, n):
+        """
+        :type x: float
+        :type n: int
+        :rtype: float
+        """
+        if abs(n) == 1: return x if n == 1 else 1 / x
+        if n == 0: return 1
+        return self.myPow(x * x, n//2) if n % 2 == 0 else x * self.myPow(x * x, (n-1)//2)</code></pre>
