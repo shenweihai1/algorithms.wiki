@@ -1,4 +1,6 @@
-<pre><code># sort two columns by flashbacks
+<pre><code>ord('a') # 97
+chr(97) # 'a'
+# sort two columns by flashbacks
 ans = [(1, 2), (1, 1), (-1, 2)]
 ans = sorted(ans, key=lambda x: (-x[1], -x[0]))
 print ans
