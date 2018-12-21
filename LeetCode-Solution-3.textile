@@ -14,3 +14,31 @@
         if abs(n) == 1: return x if n == 1 else 1 / x
         if n == 0: return 1
         return self.myPow(x * x, n//2) if n % 2 == 0 else x * self.myPow(x * x, (n-1)//2)</code></pre>
+
+***
+*Leetcode 535 tiny Url*
+<pre><code>class Codec:
+    def __init__(self):
+        self.kv = {}
+        
+    def encode(self, longUrl):
+        """Encodes a URL to a shortened URL.
+        
+        :type longUrl: str
+        :rtype: str
+        """
+        import hashlib
+        m = hashlib.md5()
+        m.update(longUrl)
+        eUrl = m.hexdigest()
+        self.kv[eUrl] = longUrl
+        return eUrl
+
+    def decode(self, shortUrl):
+        """Decodes a shortened URL to its original URL.
+        
+        :type shortUrl: str
+        :rtype: str
+        """
+        return self.kv[shortUrl]
+# md5() is asymmetric encryption</code></pre> 
