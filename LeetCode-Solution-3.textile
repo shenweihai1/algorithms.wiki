@@ -16,7 +16,7 @@
         return self.myPow(x * x, n//2) if n % 2 == 0 else x * self.myPow(x * x, (n-1)//2)</code></pre>
 
 ***
-*Leetcode 535 tiny Url*
+*Leetcode 535 tiny Url, md5 is a kind of asymmetric encryption*
 <pre><code>class Codec:
     def __init__(self):
         self.kv = {}
@@ -40,5 +40,4 @@
         :type shortUrl: str
         :rtype: str
         """
-        return self.kv[shortUrl]
-# md5() is asymmetric encryption</code></pre> 
+        return self.kv[shortUrl]</code></pre> 
