@@ -29,3 +29,7 @@
         return eUrl
     def decode(self, shortUrl):
         return self.kv[shortUrl]</code></pre> 
+
+***
+"928.malware spread I && II":https://leetcode.com/problems/minimize-malware-spread-ii/
+!https://raw.githubusercontent.com/shenweihai1/algorithms/master/928_Sol.png!
