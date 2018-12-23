@@ -10,6 +10,5 @@
 * [Reverse a stack - Solved](https://github.com/shenweihai1/algorithms/wiki/Reverse-a-stack)
 * [N Sum Problem - n=2,3,4 - Solved](https://github.com/shenweihai1/algorithms/wiki/n-sum-Problem)
 * [Several-algorithms-about-Tree](https://github.com/shenweihai1/algorithms/wiki/Several-algorithms-about-Tree)
-* [Balanced-Parenthesis - Solved](https://github.com/shenweihai1/algorithms/wiki/Balanced-Parenthesis)
 * [Fibonacci Sequence Using Mathematics - Solved](https://github.com/shenweihai1/algorithms/wiki/Fibonacci-Sequence)
 * [Knapsack Problem](https://github.com/shenweihai1/algorithms/wiki/Knapsack-Problem)
