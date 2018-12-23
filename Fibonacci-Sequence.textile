@@ -1,2 +1,0 @@
-*Problem* Time complexity is O(logn)
-!https://raw.githubusercontent.com/shenweihai1/algorithms/master/Fibonacci_equation_solution.png(Equation_Solution)!
