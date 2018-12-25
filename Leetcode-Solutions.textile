@@ -1,14 +1,6 @@
 ***
-"910: Smallest Range":https://leetcode.com/problems/smallest-range-ii/
-初步想法肯定把大的减小，把小的增大，最次也是同时增大或者同时减小，不存在把小的减小反而把大的增大，想到这一步就好做了, 我们先将A排序，然后将若干个大的减小，剩下的小的增大，但是具体将多少个大的减小呢，这个我们不能确定，所以我们得依次遍历
-
-***
 "528: Random Pick with Weight":https://leetcode.com/problems/random-pick-with-weight/description/
 !https://raw.githubusercontent.com/shenweihai1/algorithms/master/528_sol.png!
-
-***
-"236. Lowest Common Ancestor of a Binary Tree":https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/description/
-!https://raw.githubusercontent.com/shenweihai1/algorithms/master/236_Solution.png!
 
 ***
 "238. Product of Array Except Self":https://leetcode.com/problems/product-of-array-except-self/description/
@@ -19,21 +11,9 @@
 !https://raw.githubusercontent.com/shenweihai1/algorithms/master/76_Solution.png!
 
 ***
-"561. Longest palindromic subsequence":https://leetcode.com/problems/longest-palindromic-subsequence/description/
-!https://raw.githubusercontent.com/shenweihai1/algorithms/master/516_Palindromic.png!
-
-***
 "301. Remove Invalid Parentheses":https://leetcode.com/problems/remove-invalid-parentheses/description/
 !https://raw.githubusercontent.com/shenweihai1/algorithms/master/301_solution1.png!
 !https://raw.githubusercontent.com/shenweihai1/algorithms/master/301_solution2.png!
-
-***
-"886. Bipartition":https://leetcode.com/problems/possible-bipartition/description/
-!https://raw.githubusercontent.com/shenweihai1/algorithms/master/886_Bipartition_Solution.png!
-
-***
-"518. Coin Change":https://leetcode.com/problems/coin-change-2/description/
-!https://raw.githubusercontent.com/shenweihai1/algorithms/master/518_Coin_Change_Solution.png!
 
 ***
 "324. Wiggle Sort":https://leetcode.com/problems/wiggle-sort-ii/description/ 
