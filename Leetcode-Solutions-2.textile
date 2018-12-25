@@ -1,18 +1,4 @@
-***
-"337. House Robber III":https://leetcode.com/problems/house-robber-iii/description/
-使用两个返回值，而不是两个递归函数的参数，可以避免重复递归
-<pre><code>class Solution(object):   
-    def rob(self, root):
-        if not root:
-            return 0    
-        return max(self.dfs(root))    
-    def dfs(self, root):
-        if not root:
-            return 0, 0
-        ll, lr = self.dfs(root.left)
-        rl, rr = self.dfs(root.right)
-        return root.val + lr + rr, max(ll + rl, ll + rr, lr + rl, lr + rr)
-</code></pre>
+
 
 ***
 "907. Sum of Subarray Minimums":https://leetcode.com/problems/sum-of-subarray-minimums/description/
