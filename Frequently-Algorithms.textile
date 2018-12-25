@@ -9,7 +9,3 @@
 ***
 *Find the majority element in the given array*
 !https://raw.githubusercontent.com/shenweihai1/algorithms/master/majority_element.png!
-
-***
-*Coin change*
-!https://raw.githubusercontent.com/shenweihai1/algorithms/master/Coin_change.png!
