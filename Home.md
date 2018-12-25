@@ -1,6 +1,5 @@
 ***
 * [Leetcode Solutions](https://github.com/shenweihai1/algorithms/wiki/Leetcode-Solutions)
-* [Find the top k In the array](https://github.com/shenweihai1/algorithms/wiki/Top-k-In-the-array)
 * [Thoughs](https://github.com/shenweihai1/algorithms/wiki/Thoughs)
 * [Longest Common Substring - Solved](https://github.com/shenweihai1/algorithms/wiki/Longest-Common-Substring)
 * [Longest Increasing Subsequence-Problem-(LIS-Problem) - Solved](https://github.com/shenweihai1/algorithms/wiki/Longest-Increasing-Subsequence-Problem-(LIS-Problem))
