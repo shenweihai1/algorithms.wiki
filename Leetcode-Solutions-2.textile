@@ -24,15 +24,3 @@
 ***
 "813.均分和最大问题":https://leetcode.com/problems/largest-sum-of-averages/
 !https://raw.githubusercontent.com/shenweihai1/algorithms/master/813_Sol.png!
-
-***
-"863.距离K的所有Nodes":https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/
-!https://raw.githubusercontent.com/shenweihai1/algorithms/master/863_Sol.png!
-
-***
-"934.Shortest bridge":https://leetcode.com/problems/shortest-bridge/
-!https://raw.githubusercontent.com/shenweihai1/algorithms/master/934_Sol.png!
-
-***
-"847.Shortest bridge":https://leetcode.com/problems/shortest-path-visiting-all-nodes
-!https://raw.githubusercontent.com/shenweihai1/algorithms/master/847_Sol.png!
