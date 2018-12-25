@@ -58,3 +58,25 @@ let
 </code></pre>
 !https://raw.githubusercontent.com/shenweihai1/algorithms/master/787_Cheapest_Flights_Quick_Solution.png(Quick Solution)!
 </code></pre>
+
+***
+"907. Sum of Subarray Minimums":https://leetcode.com/problems/sum-of-subarray-minimums/description/
+使用单调堆栈来做，思考其具体逻辑很重要。对于A[i]，求出从i-1开始连续大于A[i]的个数记做l, 从i+1开始连续大于等于A[i]的个数记做r, 则所有子数组中A[i]作为最小值得个数为 (l * r + l + r + 1)
+!https://raw.githubusercontent.com/shenweihai1/algorithms/master/907_sol.png!
+
+***
+"926.Flip String to Monotone Increasing":https://leetcode.com/problems/flip-string-to-monotone-increasing/
+!https://raw.githubusercontent.com/shenweihai1/algorithms/master/926_sol.png!
+
+***
+"927.Three Equal Parts":https://leetcode.com/problems/three-equal-parts/description/
+!https://raw.githubusercontent.com/shenweihai1/algorithms/master/927_sol.png!
+
+
+***
+"745: 前后缀搜索":https://leetcode.com/problems/prefix-and-suffix-search/
+!https://raw.githubusercontent.com/shenweihai1/algorithms/master/745_Sol.png!
+
+***
+"813.均分和最大问题":https://leetcode.com/problems/largest-sum-of-averages/
+!https://raw.githubusercontent.com/shenweihai1/algorithms/master/813_Sol.png!
